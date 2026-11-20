@@ -1,0 +1,13 @@
+{
+  "id": "paseo-schedules",
+  "name": "Schedule runs",
+  "description": "Browse, filter, tag, and inspect Paseo schedule runs and their transcripts.",
+  "media": [
+    "assets/screenshot-main.png",
+    "assets/screenshot-expanded.png",
+    "assets/screenshot-transcript.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.17.0-beta.1"
+  }
+}
