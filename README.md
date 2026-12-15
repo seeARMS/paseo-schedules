@@ -11,6 +11,8 @@ A [Paseo](https://paseo.sh) plugin for browsing schedules, run summaries, and ru
 - Built-in run transcript reader with a `Messages` / `All steps` toggle and support for viewing or unarchiving archived agent runs.
 - Desktop and compact/mobile layouts using Paseo's native theme tokens and UI primitives.
 
+To move the sidebar shortcut, open **Settings → Plugins → Schedule runs** and set **Sidebar position** to **Footer**. The setting applies to clients connected to that Paseo host.
+
 ## Installation
 
 Install directly from GitHub:
